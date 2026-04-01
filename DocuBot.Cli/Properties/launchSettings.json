@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DocuBot.Cli": {
+      "commandName": "Project",
+      "commandLineArgs": "validate-branch"
+    }
+  }
+}
